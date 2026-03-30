@@ -1,0 +1,5 @@
+1. Execute viscous_gravity_current.m to obtain raw simulation data.
+2. Change related parameters to obtain raw data for other cases.
+3. Additional library necessary to fastly solving the Poisson equation.
+   Please refer to "Yvan Notay, AGMG software and documentation; see http://agmg.eu" for AGMG solver (MATLAB version) .
+   Dependent files: agmg.m; dmtlagmg.mexw64; zmtlagmg.mexw64

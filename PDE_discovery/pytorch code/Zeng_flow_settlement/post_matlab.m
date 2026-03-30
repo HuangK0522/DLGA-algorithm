@@ -1,0 +1,14 @@
+Hs = load('py-hs.txt');
+figure (1); surf(Hs); shading interp;
+Hb = load('py-hb.txt');
+figure (2); surf(Hb); shading interp;
+Hsx = load('py-hsx.txt');
+figure (3); surf(Hsx); shading interp;
+Hbx = load('py-hbx.txt');
+figure (4); surf(Hbx); shading interp;
+F1 = load('py-f1.txt');
+figure (5); surf(F1); shading interp;
+F2 = load('py-f2.txt');
+figure (6); surf(F2); shading interp;
+F = load('py-f.txt');
+figure (7); surf(F); shading interp;
